@@ -1,4 +1,4 @@
-# Workshop: Quick Sort
+# Lab: Quick Sort
 def quick_sort(intlist):
     if len(intlist) <= 1:
         return intlist
